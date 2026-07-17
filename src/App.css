@@ -1,0 +1,18 @@
+#root {
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  /* 防止任何子元素意外撑出横向滚动（移动端右侧露白边的常见根因）。
+     用 clip 而不是 hidden，避免破坏筛选栏的 position: sticky。 */
+  overflow-x: clip;
+  /* 与应用背景 slate-50 一致，iOS 回弹/边缘不再露出白色 */
+  background-color: #f8fafc;
+}
